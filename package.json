@@ -53,7 +53,7 @@
     "demo:dev": "node scripts/build-demo.ts --serve"
   },
   "dependencies": {
-    "@bokuweb/zstd-wasm": "0.0.27",
+    "@bokuweb/zstd-wasm": "0.0.28",
     "@repeaterjs/repeater": "3.1.0",
     "flatbuffers": "25.9.23",
     "slice-source": "0.4.1"
